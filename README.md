@@ -1,14 +1,15 @@
-# Vue Simple Calculator
+# Interactive Data Calculator
 
-A responsive and minimal calculator built with Vue 3 and Vite.  
-Includes basic arithmetic operations, a clean interface, and a live history of recent calculations.
+An interactive and responsive web calculator built with **Vue.js**, designed for quick calculations and storing a history of operations.
 
-## Features
-- Addition, subtraction, multiplication, and division
-- Prevents multiple consecutive operators
-- Allows only one decimal per number
-- Limits decimal results to 5 places
-- Live history table (stores recent calculations)
-- Responsive layout for mobile and desktop
+## 🚀 Features
+- Basic operations: `+`, `-`, `*`, `/`
+- Decimal precision up to **5 places**
+- Prevents consecutive operators
+- Calculation history table
+- Responsive design:
+  - Side-by-side layout on large screens
+  - Stacked layout on mobile
+- Custom favicon and page title
 
-## Project Structure
+## 📂 Project Structure
